@@ -564,6 +564,7 @@ public:
     Serial.println("D_action constructor");
     name = namex;
     button_value = 0; // clear/set off
+    button_option = 0; // set start button option
   }
 /**  @brief brief BN_changed_bit in D_action is intended to turn on the LED when the
  * corresponding button is pressed. D_action is used for "start" and similar buttons.  
